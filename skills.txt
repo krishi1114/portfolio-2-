@@ -1,0 +1,5 @@
+LINUX 
+GIT 
+PYTHON 
+C/C++
+
